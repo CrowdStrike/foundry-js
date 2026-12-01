@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+      day: "monday"
+      time: "14:00"
+      timezone: "UTC"
     ignore:
       - dependency-name: "actions/checkout"
         versions: [">=6.0.2"]
